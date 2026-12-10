@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated databases and data
+chroma_db/
+data/processed/
+
+# Logs
+logs/
+
+# IDE and test cache
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Unneeded archive
+prompts.zip

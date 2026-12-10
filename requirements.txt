@@ -1,0 +1,13 @@
+gradio
+ollama
+openai
+python-dotenv
+PyYAML
+chromadb
+sentence-transformers
+fastapi
+uvicorn[standard]
+langgraph
+
+#MCP dependency
+mcp[cli]>=1.28,<2
